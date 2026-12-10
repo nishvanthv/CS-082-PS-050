@@ -1,0 +1,10 @@
+# Runnable demonstration stream. Dates correspond to data/initial.json.
+{"type":"DELIVERY_OUTCOME","submitted_at":"2026-12-10T08:00:00","delivery_date":"2026-12-10","customer_id":"C002","outcome":"NOT_DELIVERED_OPS"}
+{"type":"VACATION_HOLD","submitted_at":"2026-12-14T20:00:00","subscription_id":"S001","start_date":"2026-12-15","end_date":"2026-12-16"}
+{"type":"DELIVERY_OUTCOME","submitted_at":"2026-12-12T08:00:00","delivery_date":"2026-12-12","customer_id":"C002","outcome":"NOT_DELIVERED_CUSTOMER"}
+{"type":"CHANGE_QUANTITY","submitted_at":"2026-12-15T20:45:00","subscription_id":"S001","quantity":2}
+{"type":"ADD_ON","submitted_at":"2026-12-20T12:00:00","customer_id":"C001","product_id":"P002","quantity":1,"delivery_date":"2026-12-22"}
+{"type":"PRICE_REVISION","submitted_at":"2026-12-20T12:00:00","announced_date":"2026-12-20","product_id":"P001","price":"33.00"}
+{"type":"CHANGE_QUANTITY","submitted_at":"2026-12-20T20:00:00","subscription_id":"S003","quantity":2}
+{"type":"SKIP_DELIVERY","submitted_at":"2026-12-22T20:00:00","subscription_id":"S001","delivery_date":"2026-12-24"}
+{"type":"BUY_DELIVERY_PASS","submitted_at":"2026-12-31T10:00:00","customer_id":"C002"}

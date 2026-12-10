@@ -1,0 +1,194 @@
+{
+  "schema_version": 1,
+  "hubs": [
+    {
+      "id": "H001",
+      "name": "Central Hub",
+      "daily_capacity": 100
+    },
+    {
+      "id": "H002",
+      "name": "North Hub",
+      "daily_capacity": 50
+    }
+  ],
+  "products": [
+    {
+      "id": "P001",
+      "name": "Fresh Milk 1L",
+      "price": "30.00",
+      "perishable": true
+    },
+    {
+      "id": "P002",
+      "name": "Bread Loaf",
+      "price": "25.00",
+      "perishable": true
+    },
+    {
+      "id": "P003",
+      "name": "Weekly Essentials Box",
+      "price": "350.00",
+      "perishable": false,
+      "monthly_billed": true
+    }
+  ],
+  "customers": [
+    {
+      "id": "C001",
+      "name": "Asha Rao",
+      "address": "12 Lake Road",
+      "hub_id": "H001",
+      "slot": "MORNING",
+      "wallet_balance": "500.00",
+      "auto_recharge": true,
+      "recharge_amount": "500.00"
+    },
+    {
+      "id": "C002",
+      "name": "Dev Kumar",
+      "address": "8 North Street",
+      "hub_id": "H002",
+      "slot": "MORNING",
+      "wallet_balance": "200.00",
+      "auto_recharge": false,
+      "referrer_id": "C001"
+    },
+    {
+      "id": "C003",
+      "name": "Joy",
+      "address": "8B-404, Provident Sunworth City Apartments, Challagatta, Kengeri, Bangalore",
+      "hub_id": "H002",
+      "slot": "EVENING",
+      "wallet_balance": "530",
+      "auto_recharge": true,
+      "recharge_amount": "500.00"
+    },
+    {
+      "id": "C004",
+      "name": "Joy",
+      "address": "8B-404, Provident Sunworth City Apartments, Challagatta, Kengeri, Bangalore",
+      "hub_id": "H001",
+      "slot": "EVENING",
+      "wallet_balance": "530",
+      "auto_recharge": true,
+      "recharge_amount": "500.00"
+    },
+    {
+      "id": "C005",
+      "name": "Joy",
+      "address": "8B-404, Provident Sunworth City Apartments, Challagatta, Kengeri, Bangalore",
+      "hub_id": "H001",
+      "slot": "EVENING",
+      "wallet_balance": "530.00",
+      "auto_recharge": true,
+      "recharge_amount": "500.00"
+    },
+    {
+      "id": "C006",
+      "name": "Joy",
+      "address": "8B-404, Provident Sunworth City Apartments, Challagatta, Kengeri, Bangalore",
+      "hub_id": "H001",
+      "slot": "EVENING",
+      "wallet_balance": "530.00",
+      "auto_recharge": true,
+      "recharge_amount": "500.00"
+    },
+    {
+      "id": "C007",
+      "name": "Joy",
+      "address": "8B-404, Provident Sunworth City Apartments, Challagatta, Kengeri, Bangalore",
+      "hub_id": "H001",
+      "slot": "EVENING",
+      "wallet_balance": "530.00",
+      "auto_recharge": false,
+      "recharge_amount": "500.00"
+    },
+    {
+      "id": "C008",
+      "name": "Joy",
+      "address": "8B-404, Provident Sunworth City Apartments, Challagatta, Kengeri, Bangalore",
+      "hub_id": "H001",
+      "slot": "EVENING",
+      "wallet_balance": "500.00",
+      "auto_recharge": false,
+      "recharge_amount": "500.00"
+    },
+    {
+      "id": "C009",
+      "name": "Joy",
+      "address": "8B-404, Provident Sunworth City Apartments, Challagatta, Kengeri, Bangalore",
+      "hub_id": "H001",
+      "slot": "EVENING",
+      "wallet_balance": "500.00",
+      "auto_recharge": false,
+      "recharge_amount": "500.00"
+    },
+    {
+      "id": "C010",
+      "name": "Joy",
+      "address": "8B-404, Provident Sunworth City Apartments, Challagatta, Kengeri, Bangalore",
+      "hub_id": "H001",
+      "slot": "EVENING",
+      "wallet_balance": "500.00",
+      "auto_recharge": false,
+      "recharge_amount": "500.00"
+    },
+    {
+      "id": "C011",
+      "name": "Joy",
+      "address": "8B-404, Provident Sunworth City Apartments, Challagatta, Kengeri, Bangalore",
+      "hub_id": "H001",
+      "slot": "EVENING",
+      "wallet_balance": "500.00",
+      "auto_recharge": false,
+      "recharge_amount": "500.00"
+    },
+    {
+      "id": "C012",
+      "name": "Joy",
+      "address": "8B-404, Provident Sunworth City Apartments, Challagatta, Kengeri, Bangalore",
+      "hub_id": "H001",
+      "slot": "EVENING",
+      "wallet_balance": "500.00",
+      "auto_recharge": false,
+      "recharge_amount": "500.00"
+    },
+    {
+      "id": "C013",
+      "name": "Joy",
+      "address": "8B-404, Provident Sunworth City Apartments, Challagatta, Kengeri, Bangalore",
+      "hub_id": "H001",
+      "slot": "EVENING",
+      "wallet_balance": "500.00",
+      "auto_recharge": false,
+      "recharge_amount": "500.00"
+    }
+  ],
+  "subscriptions": [
+    {
+      "id": "S001",
+      "customer_id": "C001",
+      "product_id": "P001",
+      "quantity": 1,
+      "frequency": "DAILY",
+      "start_date": "2026-12-10"
+    },
+    {
+      "id": "S002",
+      "customer_id": "C002",
+      "product_id": "P002",
+      "quantity": 1,
+      "frequency": "ALTERNATE",
+      "start_date": "2026-12-10"
+    },
+    {
+      "id": "S003",
+      "customer_id": "C001",
+      "product_id": "P003",
+      "quantity": 1,
+      "frequency": "WEEKLY",
+      "start_date": "2026-12-12"
+    }
+  ]
+}

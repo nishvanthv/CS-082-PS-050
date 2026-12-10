@@ -1,0 +1,8 @@
+__pycache__/
+.pytest_cache/
+*.py[cod]
+/output/*
+!/output/pdf/
+/output/pdf/*
+!/output/pdf/CS-082-PS-050_Design.pdf
+.venv/
